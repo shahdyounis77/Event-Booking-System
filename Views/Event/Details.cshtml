@@ -1,0 +1,18 @@
+@model ProjectEventBooking.ViewModels.EventDetailsVM
+@{
+    ViewData["Title"] = "Details";
+}
+<div class="card card-soft p-4">
+    <h2 class="mb-0">@Model.Title</h2>
+    <p class="text-muted mb-2">By <strong>@Model.OrganizerName</strong> • @Model.Date.ToString("yyyy-MM-dd")</p>
+    <p>@Model.Description</p>
+
+    <div class="mt-3">
+        @if(Model.UserHasBooked){
+            <button class="btn btn-secondary" disabled>✅ You already booked this</button>
+        } else {
+            <a class="btn btn-dark" asp-controller="Booking" asp-action="Book" asp-route-id="@Model.Id">Book</a>
+        }
+        <a class="btn btn-outline-dark" asp-action="Index">Back to list</a>
+    </div>
+</div>

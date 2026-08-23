@@ -1,0 +1,13 @@
+@model ProjectEventBooking.Models.Event
+@{
+    ViewData["Title"] = "Delete Event";
+}
+<div class="card card-soft p-4">
+    <h2>Delete Event</h2>
+    <p>Are you sure you want to delete <strong>@Model.Title</strong>?</p>
+    <form asp-action="Delete" method="post">
+        <input type="hidden" asp-for="Id" />
+        <button class="btn btn-dark">Yes, Delete</button>
+        <a class="btn btn-outline-dark" asp-action="Index">Cancel</a>
+    </form>
+</div>

@@ -1,0 +1,28 @@
+@model IEnumerable<ProjectEventBooking.Models.Booking>
+@{
+    ViewData["Title"] = "My Bookings";
+}
+<h2>My Bookings</h2>
+<table class="table table-hover table-bordered">
+    <thead class="table-light">
+        <tr>
+            <th>Event</th>
+            <th>Date</th>
+            <th>Organizer</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var b in Model)
+        {
+            <tr>
+                <td>@b.Event!.Title</td>
+                <td>@b.Event!.Date.ToString("yyyy-MM-dd")</td>
+                <td>@b.Event!.OrganizerName</td>
+                <td>
+                    <a class="btn btn-sm btn-dark" asp-controller="Event" asp-action="Details" asp-route-id="@b.EventId">Details</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

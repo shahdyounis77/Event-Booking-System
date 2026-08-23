@@ -1,0 +1,48 @@
+:root{
+    --pink:#f8a5c2;
+    --rose:#ffdde7;
+    --lilac:#e6d7ff;
+    --pearl:#fff7fb;
+    --ink:#3b2a35;
+}
+
+body{
+    background: linear-gradient(180deg, var(--pearl), #ffffff);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+.soft-navbar{
+    background: linear-gradient(90deg, var(--rose), var(--lilac));
+    border-bottom: 2px solid rgba(0,0,0,0.05);
+    box-shadow: 0 8px 24px rgba(248,165,194,.25);
+}
+
+.card-soft{
+    border: none;
+    border-radius: 20px;
+    background: #fff;
+    box-shadow: 0 8px 24px rgba(248,165,194,.25);
+}
+
+.btn-dark{
+    background-color: var(--pink);
+    border-color: var(--pink);
+    color: #3b2a35;
+    font-weight: 600;
+}
+.btn-dark:hover{
+    filter: brightness(.95);
+}
+
+a{
+    color: #b5179e;
+}
+a:hover{
+    color: #9c0c86;
+}
+
+.form-control, .form-select{
+    border-radius: 14px;
+    border: 2px solid var(--rose);
+}
